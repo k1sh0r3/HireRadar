@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T12:51:28.182229+00:00",
+  "generated_at": "2026-12-26T12:08:52.839633+00:00",
   "total": 600,
   "sources": [
    "About Sephora",
@@ -206,6 +206,52 @@
    "first_seen_at": "2026-12-11T22:41:26.243598+00:00"
   },
   {
+   "id": "8bea689a6c9cff0e",
+   "title": "Lead AI/ML Engineer",
+   "company": "TEKsystems",
+   "location": "Hanover, Maryland",
+   "description": "Lead GCP AI/ML Engineer (Fulltime, Remote)\n\nThink of TEKsystems Global Services (TGS) as the growth solution for enterprises today. We unleash growth through technology, strategy, design, execution and operations with a customer-first mindset for bold business leaders. We deliver cloud, data and customer experience solutions. Our partnerships with leading cloud, design and business intelligence platforms fuel our expertise. We value deep relationships, dedication to serving others and inclusion. We drive positive outcomes for our people and our business, and we stay true to our commitments and act in harmony with our words. We exist to create significant opportunity for people to achieve fulfillment through career success.\n\nReady to join us?\n\nHeres what the opportunity supported through our TGS Talent Acquisition Team requires:\n\nWe are looking for a highly experienced Lead AI Engineer with expert-level proficiency in Python, machine learning, and Google Cloud Platform (GCP) to guide our AI initiatives and mentor a talented engineering team. While this is not a dedicated enterprise architect position, you will participate in architecture reviews and coordinate closely with Subject Matter Experts (SMEs) to get cloud AI solutions reviewed, ensuring robust GCP-native deployments, MLOps best practices, and high engineering standards across all projects.\n\nKey Responsibilities\n\nDesign and lead the development of advanced machine learning models and AI systems built on Google Cloud Platform (GCP), actively participating in architecture reviews and collaborating with SMEs to refine technical designs.\n\nProvide technical leadership and mentorship to a team of AI/ML engineers and data scientists.\n\nOversee end-to-end GCP project lifecycles: from big data ingestion and preprocessing using BigQuery, through Vertex AI model training and validation, to production deployment and monitoring.\n\nCollaborate with enterprise architects, SMEs, product managers, and business stakeholders to align AI development with enterprise standards and translate business objectives into scalable GCP technical solutions.\n\nDesign and implement robust MLOps workflows on GCP using Vertex AI Pipelines, Vertex Model Registry, and automated CI/CD practices.\n\nEstablish and enforce best practices for coding, model validation, versioning, and reproducibility.\n\nReview code, provide constructive feedback, and ensure high-quality deliverables.\n\nStay abreast of the latest research and advancements in AI/ML, and drive the adoption of new technologies and methodologies.\n\nPresent technical concepts and project progress to both technical and non-technical audiences.\n\nRequired Skills & Qualifications\n\n5+ years of experience in SDLC experience along with AI/ML engineering, with at least 2 years in a technical leadership or lead role.\n\nExpert-level Python programming skills and deep familiarity with ML libraries (NumPy, pandas, scikit-learn, TensorFlow, LangChain, PyTorch, etc.).\n\nDemonstrated experience architecting and deploying production-grade machine learning systems.\n\nStrong understanding of data engineering, feature engineering, and big data tools.\n\nStrong practical knowledge of GCP AI/ML architecture and services (Vertex AI, BigQuery, Cloud Storage, GKE), with experience participating in technical architecture reviews and coordinating solution signoffs with SMEs.\n\nProven track record of building and managing MLOps pipelines on GCP, utilizing Vertex AI Pipelines and Model Registry for enterprise AI deployments.\n\nExcellent communication, leadership, and team management skills.\n\nBachelors or Masters degree in Computer Science, Engineering, or a related field.\n\nNice to Have\n\nExperience with NLP, computer vision, or generative AI models.\n\nFamiliarity with CI/CD pipelines and infrastructure automation for ML projects.\n\nKnowledge of Agentic frameworks, and some experience building agents from scratch for enterprise use cases.\n\nContributions to open-source AI/ML projects or published ",
+   "apply_url": "https://careers.teksystems.com/us/en/job/JP-006478044/Lead-AI-ML-Engineer",
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "source": "TEKsystems Careers",
+   "remote": false,
+   "employment_type": "Full-time",
+   "tags": [],
+   "sponsorship_notes": [],
+   "recruiter_email": null,
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": true,
+   "salary_min": 133100,
+   "salary_max": 199700,
+   "salary_text": "$133,100 \u2013 $199,700",
+   "first_seen_at": "2026-12-21T13:51:47.589587+00:00"
+  },
+  {
+   "id": "3d7f0a5e066b55aa",
+   "title": "Software Engineer, Machine Learning (Associate or Experienced) (62234)",
+   "company": "Boeing",
+   "location": "Collinsville, Illinois",
+   "description": "Job Summary\n\nJob Description\n\nAt Boeing, we innovate and collaborate to make the world a better place. We're committed to fostering an environment for every teammate that's welcoming, respectful and inclusive, with great opportunity for professional growth. Find your future with us.\n\nThe Boeing Company is seeking a Software Engineer, Machine Learning (Associate or Experienced) to join our Computational Electromagnetics Data Machine Learning team in Berkeley, MO (Greater St. Louis area). This position will focus on supporting Phantom Works within the Boeing Defense, Space & Security (BDS) business organization.\n\nOur teams are currently hiring for a broad range of experience levels including; Associate or Experienced Software & Machine Learning Engineers.\n\nPhantom Works is an advanced research and development organization responsible for engaging customers through cutting-edge visual modeling and simulation; innovating cross-cutting concepts and technologies; prototyping solutions to extend current products and win new programs; and developing new businesses and entering new markets. The organization is seeking software engineers to perform software design and development for Space-based effects in support of air domain missions.\n\nThe selected candidate will drive advancements in numerical algorithm development, neural network design, machine learning applications, and data processing techniques across advanced development programs. Due to the nature of the work, candidates must have the ability to obtain a Top-Secret U.S. Security Clearance for which the government requires US citizenship.\n\nJoin Us. Do Cool Things.\n\nThis position is expected to be 100% onsite. The selected candidate will be required to work on-site at one of the listed location options. (Berkeley, MO / St. Louis, MO area)\n\nPosition Responsibilities:\n\u2022 Leads mathematical research and contributes to the research strategy for the organization.\n\u2022 Lead the development of complex algorithms to support program needs.\n\u2022 Prepare, process, and interpret large data sets into actionable metrics and prediction models.\n\u2022 Support development of test methodologies, validation plans, and correlation studies for simulation-to-measurement agreement.\n\u2022 Collaborate with multidisciplinary engineering teams to ensure solutions are compatible with performance, manufacturability, maintainability, and integration requirements.\n\u2022 Prepare technical reports, specifications, design documentation, and briefing materials for internal stakeholders and customer reviews.\n\nBasic Qualifications (Required Skills/ Experience):\n\u2022 Bachelor's degree\n\u2022 Ability to Obtain U.S. Top Secret Post-Start & Special Program Access\n\u2022 2+ years of experience with a high-level programming language such as Python or C++.\n\u2022 2+ years of experience in machine learning, deep learning, or data engineering\n\u2022 2+ years of hands-on experience with neural networks and machine learning model development\n\nPreferred Qualifications (Desired Skills/Experience):\n\u2022 3 or more years' related work experience or an equivalent combination of education and experience\n\u2022 Associate Level / Bachelor of Science degree from an accredited course of study in engineering, engineering technology (includes manufacturing engineering technology), chemistry, physics, mathematics, data science, or computer science and 2+ years of related work experience OR Bachelor's Degree and 6+ years of directly related work experience OR 10+ years of related, relevant experience\n\u2022 Experienced Level / Bachelor of Science degree from an accredited course of study in engineering, engineering technology (includes manufacturing engineering technology), chemistry, physics, mathematics, data science, or computer science and 5+ years of related work experience OR Bachelor's Degree and 9+ years of directly related work experience OR 13+ years of related, relevant experience\n\u2022 Active U.S. Top Secret Security Clearance\n\u2022 Working knowledge of electromagnetic theory as it applies ",
+   "apply_url": "https://www.careersingovernment.com/job/4786533/software-engineer/",
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "source": "Careers In Government",
+   "remote": false,
+   "employment_type": "Full-time",
+   "tags": [],
+   "sponsorship_notes": [
+    "no H-1B"
+   ],
+   "recruiter_email": null,
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": true,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": null,
+   "first_seen_at": "2026-12-26T12:08:52.821616+00:00"
+  },
+  {
    "id": "cc9c870aa2a36952",
    "title": "Senior solutions architect (West)",
    "company": "Writer",
@@ -226,28 +272,6 @@
    "salary_max": null,
    "salary_text": null,
    "first_seen_at": "2026-12-16T01:45:50.237151+00:00"
-  },
-  {
-   "id": "8bea689a6c9cff0e",
-   "title": "Lead AI/ML Engineer",
-   "company": "TEKsystems",
-   "location": "Hanover, Maryland",
-   "description": "Lead GCP AI/ML Engineer (Fulltime, Remote)\n\nThink of TEKsystems Global Services (TGS) as the growth solution for enterprises today. We unleash growth through technology, strategy, design, execution and operations with a customer-first mindset for bold business leaders. We deliver cloud, data and customer experience solutions. Our partnerships with leading cloud, design and business intelligence platforms fuel our expertise. We value deep relationships, dedication to serving others and inclusion. We drive positive outcomes for our people and our business, and we stay true to our commitments and act in harmony with our words. We exist to create significant opportunity for people to achieve fulfillment through career success.\n\nReady to join us?\n\nHeres what the opportunity supported through our TGS Talent Acquisition Team requires:\n\nWe are looking for a highly experienced Lead AI Engineer with expert-level proficiency in Python, machine learning, and Google Cloud Platform (GCP) to guide our AI initiatives and mentor a talented engineering team. While this is not a dedicated enterprise architect position, you will participate in architecture reviews and coordinate closely with Subject Matter Experts (SMEs) to get cloud AI solutions reviewed, ensuring robust GCP-native deployments, MLOps best practices, and high engineering standards across all projects.\n\nKey Responsibilities\n\nDesign and lead the development of advanced machine learning models and AI systems built on Google Cloud Platform (GCP), actively participating in architecture reviews and collaborating with SMEs to refine technical designs.\n\nProvide technical leadership and mentorship to a team of AI/ML engineers and data scientists.\n\nOversee end-to-end GCP project lifecycles: from big data ingestion and preprocessing using BigQuery, through Vertex AI model training and validation, to production deployment and monitoring.\n\nCollaborate with enterprise architects, SMEs, product managers, and business stakeholders to align AI development with enterprise standards and translate business objectives into scalable GCP technical solutions.\n\nDesign and implement robust MLOps workflows on GCP using Vertex AI Pipelines, Vertex Model Registry, and automated CI/CD practices.\n\nEstablish and enforce best practices for coding, model validation, versioning, and reproducibility.\n\nReview code, provide constructive feedback, and ensure high-quality deliverables.\n\nStay abreast of the latest research and advancements in AI/ML, and drive the adoption of new technologies and methodologies.\n\nPresent technical concepts and project progress to both technical and non-technical audiences.\n\nRequired Skills & Qualifications\n\n5+ years of experience in SDLC experience along with AI/ML engineering, with at least 2 years in a technical leadership or lead role.\n\nExpert-level Python programming skills and deep familiarity with ML libraries (NumPy, pandas, scikit-learn, TensorFlow, LangChain, PyTorch, etc.).\n\nDemonstrated experience architecting and deploying production-grade machine learning systems.\n\nStrong understanding of data engineering, feature engineering, and big data tools.\n\nStrong practical knowledge of GCP AI/ML architecture and services (Vertex AI, BigQuery, Cloud Storage, GKE), with experience participating in technical architecture reviews and coordinating solution signoffs with SMEs.\n\nProven track record of building and managing MLOps pipelines on GCP, utilizing Vertex AI Pipelines and Model Registry for enterprise AI deployments.\n\nExcellent communication, leadership, and team management skills.\n\nBachelors or Masters degree in Computer Science, Engineering, or a related field.\n\nNice to Have\n\nExperience with NLP, computer vision, or generative AI models.\n\nFamiliarity with CI/CD pipelines and infrastructure automation for ML projects.\n\nKnowledge of Agentic frameworks, and some experience building agents from scratch for enterprise use cases.\n\nContributions to open-source AI/ML projects or published ",
-   "apply_url": "https://careers.teksystems.com/us/en/job/JP-006478044/Lead-AI-ML-Engineer",
-   "posted_at": "2026-12-23T23:00:00+00:00",
-   "source": "TEKsystems Careers",
-   "remote": false,
-   "employment_type": "Full-time",
-   "tags": [],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": true,
-   "strong_match": true,
-   "salary_min": 133100,
-   "salary_max": 199700,
-   "salary_text": "$133,100 \u2013 $199,700",
-   "first_seen_at": "2026-12-21T13:51:47.589587+00:00"
   },
   {
    "id": "a49a196a00d6f74d",
@@ -13448,28 +13472,6 @@
    "salary_max": 75000,
    "salary_text": "$65k \u2013 $75k",
    "first_seen_at": "2026-12-12T21:18:38.783785+00:00"
-  },
-  {
-   "id": "dcb148bf485ad4a0",
-   "title": "Remote Office Assistant",
-   "company": "Coalition Technologies",
-   "location": "Worldwide",
-   "description": "<p class=\"h3\">Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willingness to learn and grow within a fast-paced remote work environment.</p>\n<p class=\"h3\">As an Office Assistant, you will help support daily administrative operations, assist with entry-level bookkeeping, organize client documents, support internal reporting, and help maintain accurate company records. This position offers strong growth potential for the right candidate, including opportunities for advancement within the Accounting team or other departments.</p>\n<p class=\"h3\">We are looking for talented and diligent candidates who perform well on our skills assessments. Strong skills test performance may be considered even if a candidate does not meet every preferred experience or educational background requirement.</p>\n<p class=\"h3\">\u00a0</p>\n<p class=\"h3\"><strong>Why Join Coalition Technologies?</strong></p>\n<p class=\"h3\">Coalition Technologies is committed to delivering high-quality work for our clients while providing our team with a fun, thriving, innovative, and growth-focused work environment. We offer:</p>\n<ul style=\"\">\n<li style=\"\">100% remote work with a company that has supported remote team members for more than a decade</li>\n<li style=\"\">Competitive profit-sharing bonus plan, with up to 50% of company profits paid to full-time employees each month</li>\n<li style=\"\">Competitive Paid Time Off plan that supports work-life balance</li>\n<li style=\"\">Subsidized gym memberships</li>\n<li style=\"\">Medical, dental, vision, and life insurance packages for eligible US-based team members</li>\n<li style=\"\">International Health Insurance Reimbursement Program for eligible international team members</li>\n<li style=\"\">Device upgrade and learning reimbursement programs</li>\n<li style=\"\">Career development plans with clearly defined goals and rewards</li>\n<li style=\"\">Additional job-specific incentives and bonuses</li>\n</ul>\n<p class=\"h3\">\u00a0</p>\n<p class=\"h3\"><strong>Office Assistant Responsibilities</strong></p>\n<p class=\"h3\">As an Office Assistant, your duties will include:</p>\n<ul style=\"\">\n<li style=\"\">Answering phones and emails</li>\n<li style=\"\">Completing entry-level bookkeeping tasks, including recording expenses, organizing receipts, and maintaining transaction records</li>\n<li style=\"\">Resolving billing issues with clients and internal team members</li>\n<li style=\"\">Providing account access, usage reports, data analysis, and other ad hoc support for team members</li>\n<li style=\"\">Supporting quality assurance checks for internal and client-facing reports</li>\n<li style=\"\">Organizing new client contracts, creating invoices, and processing client payments</li>\n<li style=\"\">Contributing to internal database maintenance, upkeep, and data entry</li>\n<li style=\"\">Researching, ordering, and distributing company-wide gifts two to three times per year</li>\n<li style=\"\">Organizing company events, competitions, and special projects throughout the year</li>\n<li style=\"\">Facilitating company holiday calendars, time-off calendars, and schedule variation calendars</li>\n</ul>\n<p class=\"h3\">\u00a0</p>\n<p class=\"h3\"><strong>Required Skills and Qualifications</strong></p>\n<p class=\"h3\">The ideal candidate will have:</p>\n<ul style=\"\">\n<li style=\"\">Willingness to learn, grow, and collaborate with the team and company as a whole</li>\n<li style=\"\">Excellent verbal and written communication skills</li>\n<li style=\"\">High level of discretion, ethics, and trustworthiness</li>\n<li style=\"\">Strong attention to detail and organizational skills</li>\n<li style=\"\">Ability to support administrative, bookkeeping, billing, reporting, and data entry tasks</li>\n<li style=\"\">Innovative thinking and willingness to challenge existing methods when ",
-   "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-   "posted_at": "2026-12-11T20:18:13+00:00",
-   "source": "Remotive",
-   "remote": true,
-   "employment_type": "Full Time",
-   "tags": [],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": false,
-   "strong_match": false,
-   "salary_min": 31200,
-   "salary_max": 52000,
-   "salary_text": "$31,200 \u2013 $52k",
-   "first_seen_at": "2026-12-13T20:39:17.263517+00:00"
   }
  ]
 }
