@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T12:08:52.839633+00:00",
+  "generated_at": "2026-12-27T12:22:55.905138+00:00",
   "total": 600,
   "sources": [
    "About Sephora",
@@ -95,6 +95,52 @@
   ]
  },
  "jobs": [
+  {
+   "id": "9ef022a8bf90a842",
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+   "company": "Scale AI",
+   "location": "San Francisco, CA; New York, NY",
+   "description": "<p>Scale\u2019s Superintelligence business unit is a new, fast-paced org pursuing big bets for the future of AI. As a Strategic Projects Lead (SPL), you will lead initiatives that will drive $XXXM+ in new revenue for the business.&nbsp;</p> <p>In Engineering/Design, that means working with practicing architects, engineers and designers to teach models how to read, produce and check real design work.</p> <p>This is a demanding role. As an SPL, you\u2019ll wear many hats: Operator, Product Manager, Engineer, and customer-facing Engagement Manager. The people who do well here learn extremely fast in ambiguous situations, work hard and quick without losing track of the details, are comfortable getting into the weeds, and want intense, impactful work that speeds up their career.&nbsp;</p> <p><strong>You will:</strong></p> <ul> <li>Work on some of the most impactful problems at the intersection of design, engineering, and AI, starting with defining what good looks like in design and engineering data</li> <li>Own the execution of our expert contract operations for design and engineering projects, managing practicing architects, mechanical, civil and structural engineers, and industrial designers</li> <li>Partner with engineering and research on the tooling these tasks depend on, from CAD and BIM environments to scripting and automation</li> <li>Lead cross-functional projects with Engineering, Ops, Go-to-Market and Research</li> <li>Work directly with customers\u2019 research teams, explaining in plain language why a model\u2019s drawing or part is, or isn\u2019t, buildable</li> <li>Give regular progress updates to Scale\u2019s executive team</li> </ul> <p><strong>Ideal Qualifications:</strong></p> <ul> <li>A design or engineering degree, on either the building track (architecture, architectural, civil or structural engineering, building science, construction management, computational design) or the product track (mechanical, industrial or product design, design engineering, aerospace, manufacturing, mechatronics)</li> <li>2+ years of practice, with at least one project or drawing package you owned end to end through a full phase</li> <li>Day-to-day fluency in the tools of your track, such as Revit, ArchiCAD, AutoCAD or Rhino, or SolidWorks, Onshape, Creo, NX, CATIA or Fusion</li> <li>Strong problem solving skills - you can break a messy design ask into pieces that someone else can produce and check</li> <li>An entrepreneurial mindset - being excited to build things from scratch in fast-moving environments</li> </ul> <p><strong>Preferred Qualifications:</strong></p> <ul> <li>Licensure or credentials - ARE progress or a license (NCARB, ARB, OAA and similar), PE or EIT, CEng, P.Eng, plus Autodesk certifications, CSWP, GD&amp;T, or LEED AP</li> <li>Computational skills - Grasshopper, Dynamo, Python, the Revit API, Onshape FeatureScript, or CAD automation</li> <li>Time at a design firm, an engineering consultancy, a contractor\u2019s VDC team, a hardware company, or a CAD/AEC software company</li> <li>Real use of AI design tools</li> <li>Zero-to-one experience, such as founding an AEC-tech, construction-tech or hardware startup</li> </ul> <p>&nbsp;</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><em>Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hir",
+   "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005",
+   "posted_at": "2026-12-26T22:48:05-05:00",
+   "source": "Greenhouse",
+   "remote": false,
+   "employment_type": "",
+   "tags": [],
+   "sponsorship_notes": [],
+   "recruiter_email": "candidate-accommodations@scale.com",
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": false,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": null,
+   "first_seen_at": "2026-12-27T12:22:55.894267+00:00"
+  },
+  {
+   "id": "6bfad2476863baa8",
+   "title": "Compute & Infrastructure Counsel, Hardware",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+   "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the Role</strong></h2> <p>As Compute and Infrastructure Counsel at Anthropic, you'll lead legal execution for our compute hardware and supply chain transactions: the design, development, procurement, and manufacturing of compute hardware; the purchase of component commodities, semiconductors, and long-lead datacenter equipment; and custom chip development.</p> <p>You'll work deal by deal with the Compute and Infrastructure business teams who source, build, and deploy our infrastructure. Much of this market is supply-constrained, so the job is less about redlining to our template and more about knowing which terms to fight for and explaining the remaining risk in plain language. You'll translate between business needs and contract language, and help us protect our IP while moving at speed.</p> <p>You'll also be the in-house coordinator between internal stakeholders and specialized outside counsel, making sure that outside work product aligns with Anthropic's commercial objectives and our overall compute strategy.</p> <h2><strong>Key Responsibilities</strong></h2> <ul> <li>Negotiate strategic agreements with key technology partners and suppliers that represent some of Anthropic's largest and lengthiest capital commitments</li> <li>Draft, support, structure, and negotiate development, supply, manufacturing, and purchase agreements for components, commodities, and other compute hardware, including master purchase agreements, design and manufacturing services agreements, statements of work, capacity reservation agreements, and long-term supply agreements, covering forecasts, binding commitments, allocation, pricing mechanisms, and prepayments</li> <li>Contract for long-lead datacenter equipment ordered before sites are final, including quality, warranty, and delivery terms; build in flexibility on specifications, schedule, storage, title, and redeployment; and manage the related legal workstreams</li> <li>Negotiate quality, warranty, epidemic-failure, and recall terms that match how the hardware is actually deployed</li> <li>Protect Anthropic's IP in custom hardware and chip development work, including ownership, licenses, manufacturing rights, and NRE (non-recurring engineering) terms</li> <li>Advise and collaborate with Compute, Infrastructure, Finance, Corporate Development, and Supply Chain partners on strategic deal structuring, including how hardware supply terms fit the power, cooling, security, and delivery timing of the datacenters where the equipment will run, and give clear legal and risk management recommendations they can act on</li> <li>Work with Security, Export Controls, Tax, and Insurance colleagues to integrate their requirements into each deal</li> <li>Manage outside counsel on complex or specialized matters while keeping ownership of strategy and outcomes</li> <li>Build and improve templates, playbooks, and processes, including AI-assisted ones, so the team can scale, and escalate novel structures or terms that create downstream risk for operational flexibility</li> </ul> <h2><strong>Minimum Qualifications</strong></h2> <ul> <li>Hold a law degree (JD, LLB, or equivalent) and meet the local licensing requirements to work as in-house counsel where you'll be based</li> <li>Hands-on experience negotiating technology transactions</li> <li>Ability to distill a complicated legal issue into a short, actionable recommendation for a business partner</li> <li>Ability to turn what engineers and sourcing leads need into workable contract terms</li> <li>Good judgment about which issues to escalate and which to re",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
+   "posted_at": "2026-12-26T16:01:37-05:00",
+   "source": "Greenhouse",
+   "remote": false,
+   "employment_type": "",
+   "tags": [
+    "H-1B"
+   ],
+   "sponsorship_notes": [],
+   "recruiter_email": null,
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": false,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": null,
+   "first_seen_at": "2026-12-27T12:22:55.894267+00:00"
+  },
   {
    "id": "e4c49d5d83a065cd",
    "title": "Senior Software Engineer, North Foundation",
@@ -13427,50 +13473,6 @@
    "salary_min": null,
    "salary_max": null,
    "salary_text": null,
-   "first_seen_at": "2026-12-12T21:18:38.783785+00:00"
-  },
-  {
-   "id": "22fbb1d8861ac13d",
-   "title": "LLM Application Engineer Build Safe, Useful AI Assistants",
-   "company": "Merci Technologies, Inc.",
-   "location": "New York, New York",
-   "description": "MerciIT is hiring a Generative AI / LLM Specialist on behalf of a client building AI assistants and automation into its products and internal tools. The role calls for 3+ years in software engineering or machine learning, hands-on experience delivering an LLM application, strong Python and REST API skills, and working knowledge of embeddings and vector databases. You will develop RAG pipelines, evaluate outputs and add privacy and security guardrails.",
-   "apply_url": "https://us.trabajo.org/job-3991-060702817231947e1d4506b053967660",
-   "posted_at": "2026-12-11T23:00:00+00:00",
-   "source": "Trabajo.org",
-   "remote": false,
-   "employment_type": "",
-   "tags": [],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": true,
-   "strong_match": true,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": null,
-   "first_seen_at": "2026-12-12T21:18:38.783785+00:00"
-  },
-  {
-   "id": "c331def05980c0cb",
-   "title": ".NET Software Developer",
-   "company": "Taylor Corporation",
-   "location": "Arden Hills, Minnesota",
-   "description": "Let Us Power Your Potential\n\nVenture Solutions, a Taylor Company, is a dynamic, diversified company with big plans for the future \u2015 and your career. We power our employees\u2019 potential and strive to create opportunity and security for every member of the team. If you\u2019re ready for something bigger \u2015 more challenge, more variety, more pathways for professional growth \u2015 we should talk. We\u2019re passionate about our work, we believe there is always a better way, and we\u2019re looking for people like you.\n\nReady to reach your potential? It\u2019s time to look at Venture Solutions.\n\nYour Opportunity: Venture Solutions is seeking a .NET Software Developer that will work with the development team and with Technical Lead to be responsible for maintaining applications used to process high volumes of customer-supplied data and pre-composed components into documents. The developer will work on integrations with a variety of third-party document composition systems, data cleansing and validation systems, and ERP systems.\n\nWork Authorization: To be considered for Taylor opportunities, candidates must be authorized to work in the United States without the need for employer sponsorship.\n\nYour Responsibilities\n\n\u2022 Maintains, fixes and enhances existing software applications to adhere to designs supporting internal business requirements and external customers\n\u2022 Creates test plans and unit tests and executes those for applications\n\u2022 Follow code review and testing processes, procedures, and plans\n\u2022 Write documentation in code and in issue tracking systems that supports other team members\n\u2022 Integrate software components and third-party programs\n\u2022 Produce clean, efficient code based on coding standards\n\u2022 Follows safe data handling practices and processes\n\u2022 Follows secure coding practices\n\u2022 Follows Quality guidelines and procedures\n\u2022 Performs work in a timely manner\n\u2022 Communicates status to technical lead or manager\n\u2022 Other duties and responsibilities as assigned by the lead\n\u2022 Off hours and on call duties as necessary\n\nYour Must Have\n\n\u2022 Bachelor\u2019s Degree in Computer Science, Information Technology and 2+ years of experience or equivalent\n\u2022 Experience with .NET, C#, SQL, Azure, Jira\n\u2022 Experience in debugging, testing, and maintaining complex software applications\n\u2022 Flexible and willing to accept a change in priorities as necessary\n\u2022 Strong attention to detail\n\u2022 Resourcefulness and troubleshooting aptitude\n\u2022 Excellent oral and written communication\n\nWe Would Also Prefer\n\n\u2022 Experience with VB6, OpenText Exstream, Compart, Solimar\n\nThe anticipated annual salary range for this position is $65,000 - $75,000. The actual base salary offered depends on a variety of factors, which may include as applicable, the qualifications of the individual applicant for the position, years of relevant experience, specific and unique skills, level of education attained, certifications or other professional licenses held, and the location in which the applicant lives and/or from which they will be performing the job. The range listed is just one component of Taylor Corporation\u2019s total compensation and benefits package for employees.\n\nAbout Taylor Corporation\n\nOne of the largest print and communications firms in North America, Taylor\u2019s family of companies provides a diverse set of products, services and technologies that address the toughest business challenges. We work diligently each day to create printed and digital marketing communication solutions that help power many of the world\u2019s most recognizable brands.\n\nWith more than 50 years of category expertise and 10,000 employees spanning dozens of U.S. states and multiple countries, Taylor serves businesses and distributors both large and small. Our employees enjoy a comprehensive benefit package including a choice of several health plans, dental, vision, wellness programs, life and disability coverage, flexible spending accounts, health savings accounts, a 401(k) plan with company match, paid time off (PTO) and 64 hours of annual holiday",
-   "apply_url": "https://www.linkedin.com/jobs/view/net-software-developer-at-taylor-corporation-4499193920",
-   "posted_at": "2026-12-11T22:00:00+00:00",
-   "source": "LinkedIn",
-   "remote": false,
-   "employment_type": "",
-   "tags": [],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": false,
-   "strong_match": false,
-   "salary_min": 65000,
-   "salary_max": 75000,
-   "salary_text": "$65k \u2013 $75k",
    "first_seen_at": "2026-12-12T21:18:38.783785+00:00"
   }
  ]
