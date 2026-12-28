@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T12:22:55.905138+00:00",
+  "generated_at": "2026-12-28T15:09:19.998732+00:00",
   "total": 600,
   "sources": [
    "About Sephora",
@@ -95,6 +95,28 @@
   ]
  },
  "jobs": [
+  {
+   "id": "70a9ea329b354e19",
+   "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+   "company": "LangChain",
+   "location": "Remote - Europe",
+   "description": "ABOUT US\n\nAt LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale.\n\nWe've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.\n\nMore than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale.\n\n\n\n\nABOUT THE ROLE\n\nSmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them.\n\nWe build the storage and query layer behind LangSmith, purpose-built for AI observability and evaluation and designed to handle rapidly growing volumes of large, nested, long-running traces that agents produce.\n\nWe're a small, fast-moving team of systems engineers tackling hard problems: storage layout, query execution, compaction and scaling toward trillions of agent traces. We build in Rust using Apache DataFusion and Vortex, run on Kubernetes and integrate tightly with S3, GCS and Azure Blob.\n\nWe're hiring a Software Engineer to own query performance in SmithDB, from loading runs and traces to needle-in-a-haystack searches across very large datasets. The problems are measurable, much of the ground is uncharted, and you'll see the frontier of how teams use agents.\n\nLocation: Europe, in or near Central European Time\n\n\n\n\nWHAT YOU'LL DO:\n\n - Own real-time query performance for runs and traces at massive scale\n\n - Optimize complex queries, including needle-in-a-haystack lookups and full-text search\n\n - Own latency and availability targets for our query APIs\n\n - Profile and benchmark the query path, from execution to indexing and storage layout, and translate findings into measurable performance improvements\n\n - Design and build new query features and integrate them into LangSmith\n\n - Identify and resolve the root causes of query bugs\n\n - Join the on-call rotation once you have ramped up\n\n - Work closely with teammates across time zones, with clear written handoffs\n\n\n\n\nWHAT YOU'LL BRING:\n\n - A track record of improving query performance in a database or query engine, with a substantial project you can walk us through\n\n - Experience building or running a data storage system or database at scale\n\n - Strong systems programming skills in Rust & Python or Go\n\n - Strong skills in performance profiling and debugging: memory, CPU, I/O and concurrency\n\n - Strong database and distributed systems fundamentals: query execution, indexing and storage\n\n - On-call experience for a large distributed system, including hands-on incident response and root cause analysis\n\n - Startup DNA \u2014 high agency, a strong sense of ownership, a bias toward action, and a relentless focus on execution\n\n - Insatiable curiosity and a passion for tackling complex, ambiguous problems that have yet to be defined\n\n\n\n\nNICE TO HAVE:\n\n - Experience with Apache DataFusion, Vortex or other query engines and columnar formats\n\n - Experience building low-latency systems in other domains, such as high-frequency trading systems\n\n - An SRE or infrastructure background, including Kubernetes\n\n\n\n\n\n\nCOMPENSATION PHILOSOPHY\n\nWe offer competitive compensation that includes base salary, variable compensation for relevant roles, meaningful equity, benefits, and perks. \n\nWe are hiring for this role across a range of scope, and the compensation band refle",
+   "apply_url": "https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b",
+   "posted_at": "2026-12-27T21:00:16.485000+00:00",
+   "source": "Ashby",
+   "remote": true,
+   "employment_type": "Full-time",
+   "tags": [],
+   "sponsorship_notes": [],
+   "recruiter_email": null,
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": false,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": null,
+   "first_seen_at": "2026-12-28T15:09:19.983977+00:00"
+  },
   {
    "id": "9ef022a8bf90a842",
    "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
@@ -988,6 +1010,28 @@
    "salary_max": null,
    "salary_text": null,
    "first_seen_at": "2026-12-22T13:13:42.000351+00:00"
+  },
+  {
+   "id": "5f35b63807cebf67",
+   "title": "Manager, Developer Relations - Open Source",
+   "company": "Databricks",
+   "location": "Seattle, Washington",
+   "description": "<p data-pm-slice=\"1 1 []\">RDQ427R541</p> <p>At Databricks, we are passionate about enabling data teams to solve the world's most challenging problems \u2014 from making the next mode of transportation a reality to accelerating medical breakthroughs. We do this by building and running the world's best data and AI platform, enabling our customers to use deep data insights to improve their businesses.&nbsp;Our ability to execute this mission depends on building trust and recognition within an ever-growing community of data engineers, analysts, scientists, machine learning practitioners, and AI practitioners.<br><br>Databricks\u2019 Developer Relations team is looking for a leader to manage our open source Developer Advocates, deepen our engagement across the Apache Software Foundation and Linux Foundation communities, and lead technical storytelling and experiences that strengthen trust and adoption. This role is ideal for someone who thrives in the spotlight, is known and respected in open source communities, and gets even more satisfaction from growing other advocates than from giving the keynote themselves.</p> <p>As the Developer Advocate Manager for Open Source, you'll lead the team that advocates for the projects Databricks builds in the open, and serve as a crucial link between our engineering teams and the global community of practitioners building their careers on them. Your team's remit spans the Open Lakehouse \u2014 Apache Spark\u2122 (including Spark Declarative Pipelines), Delta Lake, Unity Catalog, Apache Iceberg\u2122, and MLflow \u2014 as well as Omnigent, our open source meta-harness for composing, governing, and sharing AI agents. As the original creators of Apache Spark\u2122, Delta Lake, and MLflow, we hold ourselves to a high standard here: our credibility in these communities is earned continuously, not inherited.</p> <p>This role will leverage your expertise in building and scaling a developer relations team, and it will build on your standing within the open source world and your working relationships with the Apache Software Foundation, the Linux Foundation, and the maintainers and committers who keep these projects healthy. You'll coach your team on building a content flywheel \u2014 where a single demo, video, or talk becomes the source of truth for a dozen derivative assets \u2014 and on applying AI as a force multiplier without ever lowering the technical bar.</p> <p>Your responsibilities will encompass both team leadership and a wide range of knowledge-sharing activities. You'll lead by example: delivering engaging talks, hosting panels and meetups, creating blogs and video content, developing courseware, answering questions in community forums, and meeting one-on-one with influential contributors and maintainers.</p> <p>Community engagement will be at the heart of your role. You'll work closely with the open source communities and with product and engineering teams, ensuring that community needs and product development align seamlessly. Reporting directly to the Head of Developer Relations, you'll collaborate with fellow DevRel managers across our Databricks, App Dev, and DevRel Programs teams to create a cohesive and impactful open source strategy.</p> <p>The ideal candidate embodies the values of our Developer Relations team: a deep passion for data and AI, genuine empathy for developers' needs, and a real, demonstrated commitment to open source \u2014 including the parts that don't directly benefit Databricks.</p> <h3>More about the DevRel team</h3> <p>The Developer Relations (DevRel) team at Databricks is dedicated to building and fostering relationships with communities of data practitioners. Our goal is to drive awareness and adoption of the Databricks Data + AI Platform \u2014 including Lakeflow, Lakebase, Genie Agents, and AI/BI \u2014 alongside the open source projects that underpin it, such as Apache Spark\u2122, Delta Lake, Unity Catalog, MLflow, Apache Iceberg\u2122, and Omnigent. Our team also owns programs like the Databricks MVP program, the user group",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002",
+   "posted_at": "2026-12-22T19:23:24-05:00",
+   "source": "Greenhouse",
+   "remote": false,
+   "employment_type": "",
+   "tags": [],
+   "sponsorship_notes": [],
+   "recruiter_email": null,
+   "recruiter_phone": null,
+   "ai_ml": true,
+   "strong_match": false,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": null,
+   "first_seen_at": "2026-12-28T15:09:19.983977+00:00"
   },
   {
    "id": "da06316ceeeac24d",
@@ -13428,52 +13472,6 @@
    "salary_max": 130300,
    "salary_text": "$97,700 \u2013 $130,300",
    "first_seen_at": "2026-12-14T23:58:09.572638+00:00"
-  },
-  {
-   "id": "1fd0cb391cb4ed1c",
-   "title": "Senior MLOps Engineer",
-   "company": "Jobot",
-   "location": "Anywhere",
-   "description": "Own where changes land and what it costs to run\n\nThis Jobot Job is hosted by: Charles Simmons\nAre you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume.\nSalary: $150,000 - $175,000 per year\n\nA bit about us:\n\nSmall, mid staged AI native SaaS startup helps state and local governments modernize paper-based processes into intelligent, AI-driven digital workflows. As\u00a0we evolve into an AI-first platform, our development velocity, model iteration frequency, and cross-team complexity increase. A reliable, cost-disciplined platform is essential to scale safely and predictably.\n\nWhy join us?\n\u2022 100% work from home (US based only)\n\u2022 Own the platform that build, validation, and release loops run on and deploy to: infrastructure, environments, Kubernetes, Networking, observability, and the AI serving and routing layer.\n\u2022 Competitive base, bonus, and equity options\n\u2022 Medical, dental, and vision insurance plans, with significant employer contributions for employees AND dependents (contributions based on base-level plan; buyup plans available at additional costs)\n\u2022 Company-sponsored life, short-term, and long-term disability insurance\n\u2022 11 Paid holidays\n\u2022 Flexible time off\n\u2022 401k plan with 4% employer match\n\u2022 Monthly stipend for home office expenses\n\u2022 Monthly wellness stipend\n\nJob Details\n\nEverything runs on Azure, and the platform is getting more interesting: an AI product suite heading toward general availability, self-hosted AI observability and telemetry inside a FedRAMP-conscious boundary, autonomous agents participating in delivery, and a microservices decomposition in flight. You will deploy, operate, and scale that platform, and you will own its cost discipline.\n\nThis is a production seat with production access, and we treat that as an engineering responsibility, not a badge: least privilege, audit trails, and environment integrity are part of the job, because our customers are governments.\n\nYou will work alongside our AI Operations Engineer, who owns the agentic delivery system (the loops that build, validate, and release code). You own the platform those loops run on and deploy to: infrastructure, environments, Kubernetes, networking, observability, and the AI serving and routing layer. The boundary is simple: they own how changes move; you own where changes land and what it costs to run.\n\nResponsibilities\n\u2022 Deploy and operate our Azure platform: AKS, networking, identity, storage, and environments from development through production\n\u2022 Own infrastructure as code end to end: environments are reproducible, drift is detected, and nothing reaches an environment without platform visibility\n\u2022 Operate the AI infrastructure layer: self-hosted observability and evaluation tooling (Langfuse), product telemetry, model gateway and per-workload routing, and compliant GovCloud inference paths\n\u2022 Own cloud and AI cost: metering, budgets, unit economics, MACC drawdown strategy, and active remediation; cost is an engineering metric here, not a finance afterthought\n\u2022 Harden production access and controls: least privilege, secrets management, audit evidence, and a FedRAMP-conscious security posture\n\u2022 Partner with AI Operations on the deploy-and-release path: Octopus Deploy, environment promotion, progressive rollout, and rollback\n\u2022 Build platform reliability: monitoring, alerting, incident response, and capacity planning\n\u2022 Give the microservices decomposition the platform primitives it needs: service infrastructure, scaling patterns, and clean environment boundaries\n\nQualifications\n\u2022 5+ years in DevOps, platform engineering, or site reliability engineering in SaaS environments\n\u2022 Deep Azure experience: AKS, networking, identity (Entra), and monitoring; you have run production Kubernetes\n\u2022 Infrastructure as code as your default (Terraform, Bicep, or similar), plus strong scripting; you automate before you document\n\u2022 MLOps experience: deploying and operating LLM or ML systems in production, including model gateways, infe",
-   "apply_url": "https://www.monster.com/job-openings/senior-mlops-engineer-sterling-va--076661ef-2d60-45a3-a493-83315bd379c0",
-   "posted_at": "2026-12-12T00:00:00+00:00",
-   "source": "Monster",
-   "remote": true,
-   "employment_type": "Full-time",
-   "tags": [],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": true,
-   "strong_match": false,
-   "salary_min": 150000,
-   "salary_max": 175000,
-   "salary_text": "$150k \u2013 $175k",
-   "first_seen_at": "2026-12-21T13:51:47.589587+00:00"
-  },
-  {
-   "id": "55d32f8d0168eefc",
-   "title": "Software Developer - Machine Learning Research",
-   "company": "Epic",
-   "location": "Newark, New Jersey",
-   "description": "Please note that this position is based on our campus in Madison, WI, and requires relocation to the area. We recruit nationally and provide financial relocation assistance.\n\nCode that saves lives.\n\nAs a software developer at Epic, you\u2019ll write software that impacts the lives of 325 million patients around the world. Working in your own office, surrounded by thousands of exceptional developers, you\u2019ll use modern development methodologies and machine learning to drive innovation in healthcare.\n\nOn this small team, you\u2019ll help build AI models for improving patient care, including foundation models for clinical prediction. These models learn from Cosmos, a de-identified dataset of records from hundreds of millions of patients, to predict what\u2019s likely to happen next in a patient\u2019s care. Those predictions support diagnosis, prognosis, treatment decisions, and clinical operations inside the software clinicians use every day.\n\nYou\u2019ll train and evaluate these models, and you\u2019ll own projects from the experimentation stage to use in healthcare settings.\n\nThis team has a limited number of openings, and the selection process is competitive. Candidates not selected for this team may be considered for other teams across our software development division, which have many opportunities to work on AI-focused projects.\n\nWhat You\u2019ll Work On\n\n\u2022 Turning rich clinical data, like labs, medications, notes, and orders, into inputs a model can learn from\n\u2022 Designing and running experiments to improve how models are trained and adapted\n\u2022 Building data pipelines and training code that scale on GPU clusters\n\u2022 Developing evaluations that show whether predictions are accurate, reliable, and fair across patient populations\n\u2022 Working with physicians and researchers to figure out which predictions are actually useful\n\nWrite software for the most innovative health systems on the planet.\n\nThe top-ranked health systems in U.S. News and World Report are Epic customers. Our community includes major systems like the Mayo Clinic, Johns Hopkins, Cleveland Clinic, and Kaiser Permanente, as well as leading academic medical centers at the University of Wisconsin, University of Michigan, University of California, University of Texas, The Ohio State University, and many more.\n\nLive affordably in a city known for its rising tech talent.\n\nEpic is located just outside Madison, Wisconsin, the second fastest growing market for tech talent in the United States and home to the state capital and the University of Wisconsin. Madison, a city surrounded by water, has received accolades for being the greenest city in America (NerdWallet), the best city for renters (SmartAsset), the fittest city in America (Fitbit), and the third best metro in the US for young professionals (Forbes Advisor).\n\nMore than just important work.\n\nOur uniquely themed campus was designed to heighten your ability to get stuff done in your office, a conference room, or by the fireplace in a comfy chair. All meals are restaurant-quality but cost only a few dollars, and they\u2019re prepared by a team comprised of kitchen talent from restaurants around the country. And, after five years here, you\u2019ll earn a four-week sabbatical anywhere in the world. Staff have kayaked in Patagonia, attended a Beyonc\u00e9 concert in Ireland, built a library in Tanzania, and run a marathon in Antarctica.\n\nWe offer comprehensive benefits to keep you healthy and happy as you grow in your life and career, and your merit-based compensation will reflect the impact your work has on the company and our customers. You'll also be eligible for annual raises and bonuses, as well as stock grants, which give you an even greater stake in the success of Epic and our customers. Healthcare is global, and building the best ideas from around the world into Epic software is a point of pride. As an Equal Opportunity Employer, we know that inclusive teams design software that supports the delivery of quality care for all patients, so diversity, equity, and inclu",
-   "apply_url": "https://www.linkedin.com/jobs/view/software-developer-machine-learning-research-at-epic-4500510998",
-   "posted_at": "2026-12-11T23:00:00+00:00",
-   "source": "LinkedIn",
-   "remote": false,
-   "employment_type": "",
-   "tags": [
-    "H-1B"
-   ],
-   "sponsorship_notes": [],
-   "recruiter_email": null,
-   "recruiter_phone": null,
-   "ai_ml": true,
-   "strong_match": true,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": null,
-   "first_seen_at": "2026-12-12T21:18:38.783785+00:00"
   }
  ]
 }
